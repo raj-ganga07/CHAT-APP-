@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Dashboard</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/chat.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h3>Users</h3>
+                <button id="logoutBtn" class="logout-link">Logout</button>
+            </div>
+            <div id="userList" class="user-list">
+                </div>
+        </div>
+
+        <div class="chat-area">
+            <div class="chat-header">
+                <h3 id="chatWith">Select a user to start</h3>
+            </div>
+
+            <div class="messages" id="messages">
+                </div>
+
+            <div class="typing hidden" id="typing">
+                <span>Someone</span> is typing...
+            </div>
+
+            <form id="messageForm" class="chat-input">
+                <input 
+                    type="text" 
+                    id="messageInput" 
+                    placeholder="Type your message here..." 
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" id="sendBtn">Send</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/chat.js"></script>
+</body>
+</html>
